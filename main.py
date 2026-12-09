@@ -8,8 +8,8 @@ output/ folder).
 import os
 
 LINE = (
-    "The office plant has survived three managers, two layoffs, and "
-    "one fire drill, which makes it the most senior employee we have."
+    "I asked IT to fix my computer, so they sent me a ticket number, "
+    "a survey about the ticket, and a reminder to rate the survey."
 )
 
 
